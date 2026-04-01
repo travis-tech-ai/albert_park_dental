@@ -1,0 +1,6 @@
+langchain-community
+langchain-core
+langchain-openai
+pypdf
+fastapi 
+uvicorn
